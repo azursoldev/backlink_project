@@ -1,0 +1,9 @@
+@echo off
+echo Starting Backlink Generator...
+echo.
+echo Installing dependencies...
+call npm install
+echo.
+echo Starting both frontend and backend...
+call npm run dev
+pause
